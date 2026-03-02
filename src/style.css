@@ -1,5 +1,123 @@
 @import "bootstrap/dist/css/bootstrap.min.css";
 
-body{
+body {
+     background: green; 
+}
+
+/* carta centradad*/
+.mid {
+    margin: auto;
+    width: 20rem;
+}
+
+/* Carta*/
+.card {
+    width: 20rem;
+    height: 25rem;
+    border-radius: 1rem;
     background: white;
+    box-shadow: 0.3rem 0.3rem 0.5rem rgb(1, 1, 1, 0.5);
+    position: relative;
+}
+
+/* numero dentro de carta*/
+.card p {
+    font: 9rem/24rem arial;
+    text-align: center;
+}
+
+/*corazones*/
+div.suit-hearts:before {
+    content: "♥";
+    font-size: 7rem;
+    position: absolute;
+    top: 0.8rem;
+    left: 1.2rem;
+    margin-top: -3rem;
+    color: red;
+}
+
+div.suit-hearts:after {
+    content: "♥";
+    font-size: 7rem;
+    position: absolute;
+    bottom: 0.8rem;
+    right: 1.2rem;
+    color: red;
+    transform: rotate(180deg);
+    margin-bottom: -3rem;
+}
+
+/*diamantes*/
+div.suit-diamonds:before {
+    content: "♦";
+    font-size: 7rem;
+    position: absolute;
+    top: 0.8rem;
+    left: 1.2rem;
+    color: red;
+    margin-top: -3rem;
+}
+
+div.suit-diamonds:after {
+    content: "♦";
+    font-size: 7rem;
+    position: absolute;
+    bottom: 0.8rem;
+    right: 1.2rem;
+    color: red;
+    transform: rotate(180deg);
+    margin-bottom: -3rem;
+}
+
+/*picas*/
+div.suit-spades:before {
+    content: "♠";
+    font-size: 7rem;
+    position: absolute;
+    top: 0.8rem;
+    left: 1.2rem;
+    color: black;
+    margin-top: -3rem;
+}
+
+div.suit-spades:after {
+    content: "♠";
+    font-size: 7rem;
+    position: absolute;
+    bottom: 0.8rem;
+    right: 1.2rem;
+    color: black;
+    transform: rotate(180deg);
+    margin-bottom: -3rem;
+}
+
+/*trebol*/
+div.suit-clubs:before {
+    content: "♣";
+    font-size: 7rem;
+    position: absolute;
+    top: 0.8rem;
+    left: 1.2rem;
+    color: black;
+    margin-top: -3rem;
+}
+
+div.suit-clubs:after {
+    content: "♣";
+    font-size: 7rem;
+    position: absolute;
+    bottom: 0.8rem;
+    right: 1.2rem;
+    color: black;
+    transform: rotate(180deg);
+    margin-bottom: -3rem;
+}
+div.suit-joker {
+    background-image: url("https://media.istockphoto.com/id/1878918046/es/vector/joker-bailando-y-sonriendo-en-traje-colorido-sosteniendo-naipes-y-palo-en-manos-aisladas-en.jpg?s=612x612&w=0&k=20&c=DIATmm2w_wn0mEEGk2zUM2gaycbqTvtdiYIm37D3sOo=");
+    background-size: 100% 100%;
+}
+div.suit-joker:after,
+div.suit-joker:before{
+    content: none;
 }
