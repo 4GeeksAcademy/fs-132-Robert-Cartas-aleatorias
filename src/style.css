@@ -113,6 +113,7 @@ div.suit-clubs:after {
     transform: rotate(180deg);
     margin-bottom: -3rem;
 }
+/* joker*/
 div.suit-joker {
     background-image: url("https://media.istockphoto.com/id/1878918046/es/vector/joker-bailando-y-sonriendo-en-traje-colorido-sosteniendo-naipes-y-palo-en-manos-aisladas-en.jpg?s=612x612&w=0&k=20&c=DIATmm2w_wn0mEEGk2zUM2gaycbqTvtdiYIm37D3sOo=");
     background-size: 100% 100%;
